@@ -11,12 +11,13 @@
 - `2026-12-08` [#2030](https://github.com/fla-org/flash-linear-attention/pull/2030) [Perf] Select the Wall decode anchor directly for a single token
 - ... [view all 9 PRs →](https://github.com/fla-org/flash-linear-attention/pulls?q=is%3Apr+is%3Amerged+author%3ARuihan11)
 
-**[modelscope/ms-swift](https://github.com/modelscope/ms-swift)** (5)
+**[modelscope/ms-swift](https://github.com/modelscope/ms-swift)** (6)
+- `2026-12-30` [#10971](https://github.com/modelscope/ms-swift/pull/10971) perf(sequence-parallel): vectorize packed ring attention padding and half-index
 - `2026-09-09` [#10064](https://github.com/modelscope/ms-swift/pull/10064) perf(cuda): vectorize ring attention LSE extractio
 - `2026-09-07` [#10021](https://github.com/modelscope/ms-swift/pull/10021) perf(rlhf): vectorize padding-free log-probability restore
 - `2026-09-07` [#10002](https://github.com/modelscope/ms-swift/pull/10002) perf(npu): vectorize ring attention LSE extractio
 - `2026-08-24` [#9958](https://github.com/modelscope/ms-swift/pull/9958) perf(rlhf): vectorize padding-free sequence reductions
-- `2026-08-12` [#9889](https://github.com/modelscope/ms-swift/pull/9889) Fix MathORM false positives on parse failures
+- ... [view all 6 PRs →](https://github.com/modelscope/ms-swift/pulls?q=is%3Apr+is%3Amerged+author%3ARuihan11)
 
 **[tile-ai/TileOPs](https://github.com/tile-ai/TileOPs)** (7)
 - `2026-08-25` [#1982](https://github.com/tile-ai/TileOPs/pull/1982) [Perf][FFT] Reuse twiddle LUT in complex128 SMEM stages

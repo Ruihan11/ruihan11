@@ -1,0 +1,5 @@
+# Open-source repositories to showcase on GitHub Profile (order preserved)
+fla-org/flash-linear-attention
+modelscope/ms-swift
+tile-ai/TileOPs
+tile-ai/tilelang
